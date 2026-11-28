@@ -633,7 +633,7 @@
         "ctaCalc": "Policz swoje korzyści",
         "foot1": "70% na start",
         "foot2": "Do 80% za LIVE",
-        "foot3": "Model 3+1"
+        "foot3": "Model 5+2"
       },
       "filmCta": "Umów demo ↗",
       "filmLink": "Dwie drogi do Vesteri ↘",
@@ -722,17 +722,17 @@
         ]
       },
       "team": {
-        "eyebrow": "Vesteri 3+1 · Program poleceń",
+        "eyebrow": "Vesteri 5+2 · Program poleceń",
         "title": "Buduj swój zespół i pasywny przychód na przyszłość.",
-        "text1": "Vesteri 3+1 to program poleceń, który pozwala zbudować własny zespół. Rekrutujesz, jesteś mentorem, wspierasz. Im więcej sprzeda Twój zespół, tym więcej zarabiasz.",
+        "text1": "Vesteri 5+2 to program poleceń, który pozwala zbudować własny zespół. Rekrutujesz, jesteś mentorem, wspierasz. Im więcej sprzeda Twój zespół, tym więcej zarabiasz.",
         "text2": "To program dla tych, którzy czują, że mogą pomagać innym, a w przyszłości chcą czerpać znaczną część dochodu z mentoringu i pracy ludzi, których zaprosili do Vesteri.",
-        "level1Pct": "3%",
+        "level1Pct": "5%",
         "level1Name": "poziom 1",
         "level1Text": "Od prowizji po podziale agentów, których zaprosisz bezpośrednio.",
-        "level2Pct": "1%",
+        "level2Pct": "2%",
         "level2Name": "poziom 2",
         "level2Text": "Od prowizji po podziale agentów zaproszonych przez Twój zespół.",
-        "example": "Przykład: agent z Twojego pierwszego poziomu zamyka transakcję z prowizją 20 000 zł. Po podziale zatrzymuje 14 000 zł, a Ty otrzymujesz 3% tej kwoty, czyli 420 zł. Przed podatkami, przy spełnieniu warunków programu.",
+        "example": "Przykład: agent z Twojego pierwszego poziomu zamyka transakcję z prowizją 20 000 zł. Po podziale zatrzymuje 14 000 zł, a Ty otrzymujesz 5% tej kwoty, czyli 700 zł. Przed podatkami, przy spełnieniu warunków programu.",
         "basis": "Podstawą jest prowizja agenta, który sprzedał, liczona po podziale z Vesteri. Program finansuje Vesteri ze swojej części, więc nie pomniejsza prowizji tego agenta. Wynagrodzenie powstaje, gdy zaproszony agent zamknie transakcję."
       },
       "ways": {
@@ -778,7 +778,7 @@
           },
           {
             "label": "Budowanie zespołu",
-            "agent": "Model 3+1",
+            "agent": "Model 5+2",
             "collective": "none"
           },
           {
@@ -851,7 +851,7 @@
           },
           {
             "title": "Poznaj warunki na piśmie",
-            "text": "Udział, zasady LIVE, 3+1 i rezygnacji."
+            "text": "Udział, zasady LIVE, 5+2 i rezygnacji."
           },
           {
             "title": "Zacznij",
@@ -859,7 +859,7 @@
           }
         ]
       },
-      "faq02": "O modelu agencyjnym, Collective, prezentacjach LIVE i programie 3+1.",
+      "faq02": "O modelu agencyjnym, Collective, prezentacjach LIVE i programie 5+2.",
       "faq03": "Czym różni się Agent Vesteri od członka Collective?",
       "faq04": "Agent Vesteri pracuje w modelu agencyjnym: korzysta z zaplecza Vesteri i zatrzymuje 70–80% prowizji. Członek Collective działa pod własną marką, może posługiwać się oznaczeniem „Member of Vesteri Collective”, korzysta z Vesteri Market zgodnie z cennikiem i sam rozlicza się z klientami. Obie grupy mogą ze sobą współpracować.",
       "faq05": "Jak liczony jest udział 70–80%?",
@@ -871,11 +871,11 @@
       "faq11": "Co liczy się jako LIVE lub webinar?",
       "faq12": "Wydarzenie przeprowadzone w Vesteri Market, które spełnia warunki zapisane w umowie. Kryteria dostajesz na piśmie przed podpisaniem.",
       "faq13": "Czy muszę zapraszać innych agentów?",
-      "faq14": "Nie. Model 3+1 jest dobrowolny. Wynagrodzenie z sieci powstaje tylko z prowizji od zamkniętych transakcji zaproszonych agentów, nigdy za samo zaproszenie.",
-      "faq15": "Czy model 3+1 obniża moją prowizję?",
+      "faq14": "Nie. Model 5+2 jest dobrowolny. Wynagrodzenie z sieci powstaje tylko z prowizji od zamkniętych transakcji zaproszonych agentów, nigdy za samo zaproszenie.",
+      "faq15": "Czy model 5+2 obniża moją prowizję?",
       "faq16": "Nie. Jest finansowany z części Vesteri. Twoja prowizja po podziale jest tylko podstawą wyliczenia.",
-      "faq17": "Od jakiej kwoty liczone jest 3% i 1%?",
-      "faq18": "Od prowizji agenta, który sprzedał, po podziale z Vesteri. Przy prowizji 20 000 zł i udziale 70% agent zatrzymuje 14 000 zł, więc 3% to 420 zł, a 1% to 140 zł.",
+      "faq17": "Od jakiej kwoty liczone jest 5% i 2%?",
+      "faq18": "Od prowizji agenta, który sprzedał, po podziale z Vesteri. Przy prowizji 20 000 zł i udziale 70% agent zatrzymuje 14 000 zł, więc 5% to 700 zł, a 2% to 280 zł.",
       "faq19": "Czy Vesteri gwarantuje wzrost sprzedaży?",
       "faq20": "Nie. Pokazujemy działające narzędzia, a skuteczność oceniamy na rzeczywistych ofertach. Wyniki zależą od Twojej aktywności i rynku.",
       "faq21": "Czy mogę przejść z Collective do modelu agencyjnego?",
@@ -889,7 +889,7 @@
         "title2": "Policz swoje korzyści.",
         "call": "Zadzwoń:",
         "calc": "Policz swoje korzyści",
-        "note": "Materiał informacyjny, nie oferta wiążąca. Model 70–80%, zasady LIVE i 3+1 wymagają potwierdzenia w umowie. Wyniki sprzedaży zależą od aktywności i rynku."
+        "note": "Materiał informacyjny, nie oferta wiążąca. Model 70–80%, zasady LIVE i 5+2 wymagają potwierdzenia w umowie. Wyniki sprzedaży zależą od aktywności i rynku."
       },
       "footerDescription": "Vesteri łączy kupujących, sprzedających i agentów z ofertami z różnych rynków w Vesteri Market."
     },
@@ -924,7 +924,7 @@
     "calculator": {
       "meta": {
         "title": "Kalkulator agenta: ile zostaje Ci w Vesteri | Vesteri",
-        "description": "Policz, ile zostaje Ci w Vesteri: zatrzymujesz 70–80% prowizji. Kalkulator uwzględnia koszty LIVE, opłatę za Ads i program 3+1. Symulacja, nie prognoza zarobków."
+        "description": "Policz, ile zostaje Ci w Vesteri: zatrzymujesz 70–80% prowizji. Kalkulator uwzględnia koszty LIVE, opłatę za Ads i program 5+2. Symulacja, nie prognoza zarobków."
       },
       "skip": "Przejdź do treści",
       "eyebrow": "VESTERI · KALKULATOR DLA AGENTÓW",
@@ -959,21 +959,21 @@
       "growthHeading": "Scenariusz wzrostu (opcjonalny)",
       "growth": "Zmiana liczby transakcji w Vesteri (%)",
       "growthHint": "Domyślnie 0%. Wzrost jest symulacją, nie prognozą ani gwarancją.",
-      "networkToggle": "Pokaż potencjał sieci 3+1",
+      "networkToggle": "Pokaż potencjał sieci 5+2",
       "directAgents": "Agenci pozyskani bezpośrednio (poziom 1)",
       "indirectAgents": "Agenci drugiego poziomu",
       "teamDeals": "Średnia liczba transakcji na agenta rocznie",
       "teamShare": "Średni udział agentów sieci (%)",
       "teamShareHint": "Od 70% (bez LIVE) do 80% (3 LIVE w miesiącu).",
-      "networkNote": "Przyjmujemy tę samą średnią wartość nieruchomości i stawkę prowizji co powyżej. Poziom 1: 3% prowizji agentów po podziale z Vesteri, poziom 2: 1%. Finansowane z części Vesteri, bez pomniejszania udziału agentów dokonujących sprzedaży.",
-      "level1": "Poziom 1 (3%)",
-      "level2": "Poziom 2 (1%)",
+      "networkNote": "Przyjmujemy tę samą średnią wartość nieruchomości i stawkę prowizji co powyżej. Poziom 1: 5% prowizji agentów po podziale z Vesteri, poziom 2: 2%. Finansowane z części Vesteri, bez pomniejszania udziału agentów dokonujących sprzedaży.",
+      "level1": "Poziom 1 (5%)",
+      "level2": "Poziom 2 (2%)",
       "reset": "Przywróć przykład",
       "print": "Drukuj / zapisz PDF",
       "resultTag": "Roczna różnica względem obecnego modelu",
       "descSame": "Przy niezmienionej liczbie transakcji.",
       "descGrowth": "Uwzględniono symulowaną zmianę liczby transakcji o {pct}%.",
-      "descNetworkOn": "Z doliczonym przychodem 3+1.",
+      "descNetworkOn": "Z doliczonym przychodem 5+2.",
       "descNetworkOff": "Bez przychodu z rekrutacji.",
       "descLive": "Po odjęciu kosztów LIVE.",
       "descAds": "Po odjęciu opłaty za zarządzanie Ads.",
@@ -995,9 +995,9 @@
       "rowGrossV": "Łączna prowizja Vesteri (symulacja)",
       "rowIncomeNow": "Twoja część w obecnym modelu",
       "rowIncomeV": "Twoja część w Vesteri (rocznie)",
-      "rowNetworkDirect": "Wynagrodzenie z poziomu 1 (3%)",
-      "rowNetworkIndirect": "Wynagrodzenie z poziomu 2 (1%)",
-      "rowNetwork": "Łącznie z sieci 3+1",
+      "rowNetworkDirect": "Wynagrodzenie z poziomu 1 (5%)",
+      "rowNetworkIndirect": "Wynagrodzenie z poziomu 2 (2%)",
+      "rowNetwork": "Łącznie z sieci 5+2",
       "rowLiveCosts": "Koszt LIVE po rabacie (rocznie)",
       "rowLiveSavings": "Oszczędność dzięki rabatowi (informacyjnie)",
       "rowAdsSpend": "Budżet Ads rocznie (dziś i w Vesteri)",
@@ -1017,7 +1017,7 @@
       "moreStrong": "Ich efekt sprawdzamy w praktyce, nie dopisujemy go do kalkulatora bez danych.",
       "ctaCall": "Porozmawiajmy:",
       "ctaAgents": "Poznaj ofertę dla agentów",
-      "disclaimer": "Kalkulator jest narzędziem ilustracyjnym, a nie ofertą wiążącą, poradą podatkową ani prognozą zarobków. Wyniki przed podatkami i składkami, z uwzględnieniem tylko kosztów wpisanych przez użytkownika. Rabat na LIVE obniża koszt i nie jest drugi raz dodawany do przychodu. Koszty własne są odejmowane w tej samej wysokości od obu modeli. Koszt portali ogłoszeniowych jest odejmowany tylko od obecnego modelu, ponieważ w Vesteri finansuje go Vesteri. Budżet Ads jest odejmowany w tej samej wysokości od obu modeli; opłata za zarządzanie Ads, stałe 10% budżetu dla agentów Vesteri, jest kosztem tylko w Vesteri. Agent Vesteri nie płaci abonamentu; płatne są tylko LIVE, z rabatem agenta. Model 70–80% i 3+1 przedstawiono według założeń Vesteri. W symulacji 3+1 każdy agent sieci ma tę samą średnią liczbę transakcji, prowizję i udział; faktyczne wyniki mogą się różnić. Kwoty 3% i 1% liczone są od prowizji agenta, który sprzedał, po podziale z Vesteri. Nie uwzględniono VAT, różnic w rozliczaniu prowizji, kosztów wdrożenia ani zmiennych zasad kwalifikowania webinarów. Roczna symulacja zakłada taką samą liczbę LIVE i transakcji w każdym miesiącu. Faktyczne rozliczenie powinno uwzględniać liczbę LIVE i prowizję transakcyjną osobno w każdym miesiącu. Licznik LIVE resetuje się co miesiąc."
+      "disclaimer": "Kalkulator jest narzędziem ilustracyjnym, a nie ofertą wiążącą, poradą podatkową ani prognozą zarobków. Wyniki przed podatkami i składkami, z uwzględnieniem tylko kosztów wpisanych przez użytkownika. Rabat na LIVE obniża koszt i nie jest drugi raz dodawany do przychodu. Koszty własne są odejmowane w tej samej wysokości od obu modeli. Koszt portali ogłoszeniowych jest odejmowany tylko od obecnego modelu, ponieważ w Vesteri finansuje go Vesteri. Budżet Ads jest odejmowany w tej samej wysokości od obu modeli; opłata za zarządzanie Ads, stałe 10% budżetu dla agentów Vesteri, jest kosztem tylko w Vesteri. Agent Vesteri nie płaci abonamentu; płatne są tylko LIVE, z rabatem agenta. Model 70–80% i 5+2 przedstawiono według założeń Vesteri. W symulacji 5+2 każdy agent sieci ma tę samą średnią liczbę transakcji, prowizję i udział; faktyczne wyniki mogą się różnić. Kwoty 5% i 2% liczone są od prowizji agenta, który sprzedał, po podziale z Vesteri. Nie uwzględniono VAT, różnic w rozliczaniu prowizji, kosztów wdrożenia ani zmiennych zasad kwalifikowania webinarów. Roczna symulacja zakłada taką samą liczbę LIVE i transakcji w każdym miesiącu. Faktyczne rozliczenie powinno uwzględniać liczbę LIVE i prowizję transakcyjną osobno w każdym miesiącu. Licznik LIVE resetuje się co miesiąc."
     }
   },
   "cookieConsent": {

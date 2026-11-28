@@ -3,9 +3,9 @@
 
 /** Agent share of the commission by qualifying LIVE events in a month. */
 export const SHARES = [70, 73, 77, 80] as const;
-/** 3+1: level 1 and level 2 rates, on the selling agent's post-split commission. */
-export const LEVEL_1_RATE = 0.03;
-export const LEVEL_2_RATE = 0.01;
+/** 5+2: level 1 and level 2 rates, on the selling agent's post-split commission. */
+export const LEVEL_1_RATE = 0.05;
+export const LEVEL_2_RATE = 0.02;
 /** Vesteri's fee for managing a Vesteri agent's ad campaigns: a fixed share
  *  of the ad budget, in percent. The budget itself is the agent's. */
 export const ADS_FEE_PCT = 10;

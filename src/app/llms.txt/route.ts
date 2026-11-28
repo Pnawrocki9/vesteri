@@ -7,7 +7,7 @@ import {
 
 // llms.txt — hand-maintained summary for LLM crawlers (SEO v3).
 // Keep this summary aligned with the marketing pages (agency model: Vesteri
-// agent 70–80% and 3+1, alongside Vesteri Collective).
+// agent 70–80% and 5+2, alongside Vesteri Collective).
 export const dynamic = 'force-static';
 
 const BODY = `# Vesteri
@@ -23,10 +23,10 @@ Operator: Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, Delaware 1990
 - A Vesteri agent keeps 70% of the commission. Each qualifying LIVE viewing or webinar on Vesteri Market in a month raises that month's share: 73% after one, 77% after two, 80% after three or more. Every month starts again at 70%.
 - A Vesteri agent pays no subscription. Only LIVE viewings and webinars are paid, at an agent discount; none are included. Prices are given before the agreement is signed.
 - Vesteri signs the brokerage agreement with a Vesteri agent's client. A Collective member signs client agreements independently.
-- Vesteri 3+1 is a voluntary referral programme for Vesteri agents: 3% (level 1) and 1% (level 2) of the selling agent's commission after the split, funded from Vesteri's share. Payments arise only from closed transactions, never from an invitation alone.
+- Vesteri 5+2 is a voluntary referral programme for Vesteri agents: 5% (level 1) and 2% (level 2) of the selling agent's commission after the split, funded from Vesteri's share. Payments arise only from closed transactions, never from an invitation alone.
 - A Collective member works under their own brand and may use the designation "Member of Vesteri Collective". They use Vesteri Market at a price list that is provided before signing and forms part of the agreement; prices are available on request.
 - Consent to cooperate with Vesteri agents and other members is a condition of Collective membership. Agents agree the commission split for each transaction between themselves; suggested examples are non-binding.
-- Vesteri professional and operational support, training and the 3+1 programme are for Vesteri agents, not Collective members. Vesteri Channels is open to both groups.
+- Vesteri professional and operational support, training and the 5+2 programme are for Vesteri agents, not Collective members. Vesteri Channels is open to both groups.
 - Every agent who creates a Vesteri platform account is manually emailed an invitation to Vesteri Channels. Invitations are not automatic.
 - Listing publication requires separate verification of identity, business activity and required qualifications or insurance.
 - Approved agents publish local and international properties. Selected developments presented by Vesteri or its partners are part of Vesteri Market.
@@ -39,7 +39,7 @@ Operator: Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, Delaware 1990
 ## Polski
 
 - [Vesteri – nieruchomości lokalnie i za granicą](${SITE_URL}/pl): Vesteri Market z ofertami w Polsce i za granicą oraz agenci, którzy je prezentują.
-- [Dla agentów](${SITE_URL}/pl/dla-agentow): Agent Vesteri zatrzymuje 70–80% prowizji; zaplecze agencji, program 3+1 oraz porównanie z Vesteri Collective.
+- [Dla agentów](${SITE_URL}/pl/dla-agentow): Agent Vesteri zatrzymuje 70–80% prowizji; zaplecze agencji, program 5+2 oraz porównanie z Vesteri Collective.
 - [Kalkulator korzyści agenta](${SITE_URL}/pl/kalkulator): Symulacja wyniku agenta w Vesteri na własnych liczbach.
 - [Jak działa Vesteri Collective](${SITE_URL}/pl/jak-dziala-vesteri-collective): Rejestracja, Vesteri Channels, Vesteri Market, współpraca agentów i standardy publikowania ofert.
 - [Dla sprzedających](${SITE_URL}/pl/sprzedajacy): Profesjonalna obsługa sprzedaży i publikacja oferty w Vesteri Market.
@@ -52,7 +52,7 @@ Operator: Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, Delaware 1990
 ## English
 
 - [Vesteri – local and international property](${SITE_URL}/en): Vesteri Market for local and international property and the agents who present it.
-- [For agents](${SITE_URL}/en/agents): A Vesteri agent keeps 70–80% of the commission; agency back office, the 3+1 programme and a comparison with Vesteri Collective.
+- [For agents](${SITE_URL}/en/agents): A Vesteri agent keeps 70–80% of the commission; agency back office, the 5+2 programme and a comparison with Vesteri Collective.
 - [Agent benefits calculator](${SITE_URL}/en/calculator): Simulate an agent's result with Vesteri using your own figures.
 - [How Vesteri Collective works](${SITE_URL}/en/how-vesteri-collective-works): Registration, Vesteri Channels, Vesteri Market, agent cooperation and listing standards.
 - [For sellers](${SITE_URL}/en/sellers): Professional selling services and listing publication in Vesteri Market.
