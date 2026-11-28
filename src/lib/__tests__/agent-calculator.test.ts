@@ -18,13 +18,13 @@ describe('agent benefits calculator', () => {
     expect([0, 1, 2, 3, 7].map(share)).toEqual([70, 73, 77, 80, 80]);
   });
 
-  it('pays 3+1 on the selling agent’s commission after the split', () => {
+  it('pays 5+2 on the selling agent’s commission after the split', () => {
     const r = calculate({ ...DEFAULT_INPUT, networkOn: true });
-    // 5 agents × 8 deals × 20 000 × 70% × 3% and 10 × 8 × 20 000 × 70% × 1%.
-    expect(r.networkDirect).toBeCloseTo(16800);
-    expect(r.networkIndirect).toBeCloseTo(11200);
+    // 5 agents × 8 deals × 20 000 × 70% × 5% and 10 × 8 × 20 000 × 70% × 2%.
+    expect(r.networkDirect).toBeCloseTo(28000);
+    expect(r.networkIndirect).toBeCloseTo(22400);
     const top = calculate({ ...DEFAULT_INPUT, networkOn: true, teamShare: 80 });
-    expect(top.networkDirect).toBeCloseTo(19200);
+    expect(top.networkDirect).toBeCloseTo(32000);
   });
 
   it('charges LIVE at the discounted price and deducts own costs from both models', () => {

@@ -633,7 +633,7 @@
         "ctaCalc": "Work out your numbers",
         "foot1": "70% from day one",
         "foot2": "Up to 80% for LIVE",
-        "foot3": "The 3+1 model"
+        "foot3": "The 5+2 model"
       },
       "filmCta": "Book a demo ↗",
       "filmLink": "Two ways into Vesteri ↘",
@@ -722,17 +722,17 @@
         ]
       },
       "team": {
-        "eyebrow": "Vesteri 3+1 · Referral programme",
+        "eyebrow": "Vesteri 5+2 · Referral programme",
         "title": "Build your team and passive income for the future.",
-        "text1": "Vesteri 3+1 is a referral programme that lets you build your own team. You recruit, you mentor, you support. The more your team sells, the more you earn.",
+        "text1": "Vesteri 5+2 is a referral programme that lets you build your own team. You recruit, you mentor, you support. The more your team sells, the more you earn.",
         "text2": "It is a programme for people who feel they can help others and who, in time, want a significant part of their income to come from mentoring and from the work of the people they invited to Vesteri.",
-        "level1Pct": "3%",
+        "level1Pct": "5%",
         "level1Name": "level 1",
         "level1Text": "Of the post-split commission of agents you invite directly.",
-        "level2Pct": "1%",
+        "level2Pct": "2%",
         "level2Name": "level 2",
         "level2Text": "Of the post-split commission of agents invited by your team.",
-        "example": "Example: an agent on your first level closes a transaction with a commission of PLN 20,000. After the split they keep PLN 14,000, and you receive 3% of that amount, which is PLN 420. Before taxes, subject to the programme conditions.",
+        "example": "Example: an agent on your first level closes a transaction with a commission of PLN 20,000. After the split they keep PLN 14,000, and you receive 5% of that amount, which is PLN 700. Before taxes, subject to the programme conditions.",
         "basis": "The base is the commission of the agent who made the sale, after the split with Vesteri. Vesteri funds the programme from its own share, so it does not reduce that agent’s commission. A payment arises when an invited agent closes a transaction."
       },
       "ways": {
@@ -778,7 +778,7 @@
           },
           {
             "label": "Team building",
-            "agent": "The 3+1 model",
+            "agent": "The 5+2 model",
             "collective": "none"
           },
           {
@@ -851,7 +851,7 @@
           },
           {
             "title": "Get the terms in writing",
-            "text": "Your share, the LIVE rules, 3+1 and how to leave."
+            "text": "Your share, the LIVE rules, 5+2 and how to leave."
           },
           {
             "title": "Start",
@@ -859,7 +859,7 @@
           }
         ]
       },
-      "faq02": "About the agency model, Collective, LIVE viewings and the 3+1 programme.",
+      "faq02": "About the agency model, Collective, LIVE viewings and the 5+2 programme.",
       "faq03": "What is the difference between a Vesteri agent and a Collective member?",
       "faq04": "A Vesteri agent works in the agency model: they use the Vesteri back office and keep 70–80% of the commission. A Collective member works under their own brand, may use the designation “Member of Vesteri Collective”, uses Vesteri Market at the price list and settles with clients independently. Both groups can cooperate with each other.",
       "faq05": "How is the 70–80% share calculated?",
@@ -871,11 +871,11 @@
       "faq11": "What counts as a LIVE viewing or webinar?",
       "faq12": "An event held on Vesteri Market that meets the conditions written into your agreement. You receive the criteria in writing before you sign.",
       "faq13": "Do I have to invite other agents?",
-      "faq14": "No. The 3+1 model is voluntary. Network payments arise only from commissions on transactions closed by invited agents, never for the invitation itself.",
-      "faq15": "Does the 3+1 model reduce my commission?",
+      "faq14": "No. The 5+2 model is voluntary. Network payments arise only from commissions on transactions closed by invited agents, never for the invitation itself.",
+      "faq15": "Does the 5+2 model reduce my commission?",
       "faq16": "No. It is funded from Vesteri’s share. Your post-split commission is only the base for the calculation.",
-      "faq17": "What amount are the 3% and 1% calculated on?",
-      "faq18": "On the commission of the agent who made the sale, after the split with Vesteri. With a commission of PLN 20,000 and a 70% share the agent keeps PLN 14,000, so 3% is PLN 420 and 1% is PLN 140.",
+      "faq17": "What amount are the 5% and 2% calculated on?",
+      "faq18": "On the commission of the agent who made the sale, after the split with Vesteri. With a commission of PLN 20,000 and a 70% share the agent keeps PLN 14,000, so 5% is PLN 700 and 2% is PLN 280.",
       "faq19": "Does Vesteri guarantee higher sales?",
       "faq20": "No. We show you working tools and assess their effectiveness on real listings. Results depend on your activity and the market.",
       "faq21": "Can I move from Collective to the agency model?",
@@ -889,7 +889,7 @@
         "title2": "Work out your numbers.",
         "call": "Call:",
         "calc": "Work out your numbers",
-        "note": "For information only; not a binding offer. The 70–80% model, the LIVE rules and 3+1 must be confirmed in your agreement. Sales results depend on your activity and the market."
+        "note": "For information only; not a binding offer. The 70–80% model, the LIVE rules and 5+2 must be confirmed in your agreement. Sales results depend on your activity and the market."
       },
       "footerDescription": "Vesteri brings buyers, sellers and agents together with properties across markets in Vesteri Market."
     },
@@ -915,7 +915,7 @@
     "calculator": {
       "meta": {
         "title": "Agent calculator: what you keep with Vesteri | Vesteri",
-        "description": "Work out what you keep with Vesteri: 70–80% of your commission stays with you. Includes LIVE costs, the ad fee and the 3+1 programme. A simulation, not an earnings forecast."
+        "description": "Work out what you keep with Vesteri: 70–80% of your commission stays with you. Includes LIVE costs, the ad fee and the 5+2 programme. A simulation, not an earnings forecast."
       },
       "skip": "Skip to content",
       "eyebrow": "VESTERI · CALCULATOR FOR AGENTS",
@@ -950,21 +950,21 @@
       "growthHeading": "Growth scenario (optional)",
       "growth": "Change in the number of transactions with Vesteri (%)",
       "growthHint": "0% by default. Growth is a simulation, not a forecast or a guarantee.",
-      "networkToggle": "Show the 3+1 network potential",
+      "networkToggle": "Show the 5+2 network potential",
       "directAgents": "Agents you invited directly (level 1)",
       "indirectAgents": "Second-level agents",
       "teamDeals": "Average transactions per agent per year",
       "teamShare": "Average share of network agents (%)",
       "teamShareHint": "From 70% (no LIVE events) to 80% (3 LIVE events in a month).",
-      "networkNote": "We assume the same average property value and commission rate as above. Level 1: 3% of agents’ commission after the split with Vesteri; level 2: 1%. Funded from Vesteri’s share, without reducing the share of the agents making the sales.",
-      "level1": "Level 1 (3%)",
-      "level2": "Level 2 (1%)",
+      "networkNote": "We assume the same average property value and commission rate as above. Level 1: 5% of agents’ commission after the split with Vesteri; level 2: 2%. Funded from Vesteri’s share, without reducing the share of the agents making the sales.",
+      "level1": "Level 1 (5%)",
+      "level2": "Level 2 (2%)",
       "reset": "Restore the example",
       "print": "Print / save as PDF",
       "resultTag": "Annual difference against your current model",
       "descSame": "With the number of transactions unchanged.",
       "descGrowth": "Includes a simulated change in the number of transactions of {pct}%.",
-      "descNetworkOn": "With 3+1 income added.",
+      "descNetworkOn": "With 5+2 income added.",
       "descNetworkOff": "Without recruitment income.",
       "descLive": "After LIVE costs.",
       "descAds": "After the ad management fee.",
@@ -986,9 +986,9 @@
       "rowGrossV": "Total commission with Vesteri (simulation)",
       "rowIncomeNow": "Your part in the current model",
       "rowIncomeV": "Your part with Vesteri (per year)",
-      "rowNetworkDirect": "Level 1 income (3%)",
-      "rowNetworkIndirect": "Level 2 income (1%)",
-      "rowNetwork": "Total from the 3+1 network",
+      "rowNetworkDirect": "Level 1 income (5%)",
+      "rowNetworkIndirect": "Level 2 income (2%)",
+      "rowNetwork": "Total from the 5+2 network",
       "rowLiveCosts": "LIVE cost after discount (per year)",
       "rowLiveSavings": "Saving from the discount (for information)",
       "rowAdsSpend": "Ad budget per year (today and with Vesteri)",
@@ -1008,7 +1008,7 @@
       "moreStrong": "We test their effect in practice; we do not add it to the calculator without data.",
       "ctaCall": "Let’s talk:",
       "ctaAgents": "See the offer for agents",
-      "disclaimer": "The calculator is an illustrative tool, not a binding offer, tax advice or an earnings forecast. Results are before taxes and social contributions and include only the costs you enter. The LIVE discount lowers the cost and is not added to income a second time. Your own costs are deducted in the same amount from both models. The cost of property portals is deducted from the current model only, because with Vesteri it is funded by Vesteri. The ad budget is deducted in the same amount from both models; the ad management fee, a fixed 10% of the budget for Vesteri agents, is a cost with Vesteri only. A Vesteri agent pays no subscription; only LIVE events are paid, at the agent discount. The 70–80% model and 3+1 are shown according to Vesteri’s assumptions. In the 3+1 simulation every network agent has the same average number of transactions, commission and share; actual results may differ. The 3% and 1% amounts are calculated on the commission of the agent who made the sale, after the split with Vesteri. VAT, differences in how commission is settled, onboarding costs and changing webinar qualification rules are not included. The annual simulation assumes the same number of LIVE events and transactions every month. Actual settlement should take the number of LIVE events and the transaction commission into account separately for each month. The LIVE counter resets every month."
+      "disclaimer": "The calculator is an illustrative tool, not a binding offer, tax advice or an earnings forecast. Results are before taxes and social contributions and include only the costs you enter. The LIVE discount lowers the cost and is not added to income a second time. Your own costs are deducted in the same amount from both models. The cost of property portals is deducted from the current model only, because with Vesteri it is funded by Vesteri. The ad budget is deducted in the same amount from both models; the ad management fee, a fixed 10% of the budget for Vesteri agents, is a cost with Vesteri only. A Vesteri agent pays no subscription; only LIVE events are paid, at the agent discount. The 70–80% model and 5+2 are shown according to Vesteri’s assumptions. In the 5+2 simulation every network agent has the same average number of transactions, commission and share; actual results may differ. The 5% and 2% amounts are calculated on the commission of the agent who made the sale, after the split with Vesteri. VAT, differences in how commission is settled, onboarding costs and changing webinar qualification rules are not included. The annual simulation assumes the same number of LIVE events and transactions every month. Actual settlement should take the number of LIVE events and the transaction commission into account separately for each month. The LIVE counter resets every month."
     }
   },
   "cookieConsent": {
