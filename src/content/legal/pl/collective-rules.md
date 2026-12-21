@@ -2,11 +2,11 @@
 
 Zasady członkostwa, publikowania ofert i korzystania z Vesteri Channels
 
-Wersja 2.2 · Obowiązuje od: 28 października 2026 r. · Operator: Time2Show, Inc.
+Wersja 2.2 · Obowiązuje od: 28 października 2026 r. · Operator: Vesteri P.S.A.
 
 ## **§ 1. Postanowienia ogólne**
 
-1\. Vesteri Collective („Collective”) to społeczność niezależnych agentów i biur nieruchomości prowadzona przez Time2Show, Inc. (Delaware, USA), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, działającą pod marką Vesteri („Vesteri”). Kontakt w sprawach Collective: collective@vesteri.com.
+1\. Vesteri Collective („Collective”) to społeczność niezależnych agentów i biur nieruchomości prowadzona przez Vesteri P.S.A., działającą pod marką Vesteri („Vesteri”). Kontakt w sprawach Collective: collective@vesteri.com.
 
 2\. Regulamin określa warunki członkostwa, standardy publikowania ofert i korzystania z Vesteri Channels. System Vesteri dostępny pod adresem vesteri.estalara.com („System”), w tym Vesteri Market, podlega również odrębnemu Regulaminowi Platformy. W sprawach członkostwa i Vesteri Channels stosuje się niniejszy Regulamin.
 
@@ -90,7 +90,7 @@ Wersja 2.2 · Obowiązuje od: 28 października 2026 r. · Operator: Time2Show, I
 
 5\. Jeżeli dalsza aktywność Członka grozi szkodą dla kupujących lub sieci, Vesteri może zawiesić Członka ze skutkiem natychmiastowym na czas postępowania.
 
-6\. Od decyzji przysługuje odwołanie w ciągu 14 dni, rozpatrywane w ciągu 30 dni. Dopóki Collective liczy nie więcej niż 100 Członków, odwołania rozpatruje Zarząd (Board of Directors) Time2Show, Inc. Po przekroczeniu 100 Członków powoływana jest Komisja Collective, która przejmuje rozpatrywanie odwołań. Decyzja odwoławcza jest ostateczna w ramach Collective i nie wyłącza drogi sądowej.
+6\. Od decyzji przysługuje odwołanie w ciągu 14 dni, rozpatrywane w ciągu 30 dni. Dopóki Collective liczy nie więcej niż 100 Członków, odwołania rozpatruje Zarząd (Board of Directors) Vesteri P.S.A. Po przekroczeniu 100 Członków powoływana jest Komisja Collective, która przejmuje rozpatrywanie odwołań. Decyzja odwoławcza jest ostateczna w ramach Collective i nie wyłącza drogi sądowej.
 
 ## **§ 9. Czas trwania i zakończenie członkostwa**
 

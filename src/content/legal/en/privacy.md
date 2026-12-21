@@ -4,9 +4,9 @@
 
 ## 1. Who is the controller of your data
 
-The controller of your personal data is **Time2Show, Inc.**, a company registered in the State of Delaware (USA), address: 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, providing services under the **Vesteri** brand ("Vesteri", "we"). We conduct operational activities in Poland; our lead supervisory authority in the EU is the **President of the Personal Data Protection Office (UODO), Poland**.
+The controller of your personal data is **Vesteri P.S.A.**, providing services under the **Vesteri** brand ("Vesteri", "we"). We conduct operational activities in Poland; our lead supervisory authority in the EU is the **President of the Personal Data Protection Office (UODO), Poland**.
 
-Contact for personal data matters: **privacy@vesteri.com** or by post to the address above, marked "Personal Data / Vesteri".
+Contact for personal data matters: **privacy@vesteri.com**.
 
 Contact person for data protection matters: Piotr Nawrocki, privacy@vesteri.com.
 
@@ -90,7 +90,7 @@ Optional tools on Vesteri.com include Google Analytics (Google Ireland Limited /
 
 ## 8. Transfers outside the EEA
 
-As a rule, Vesteri service data is stored and processed in the **European Economic Area (EEA)**. Optional Google Analytics and HubSpot tools, loaded with your consent, may be an exception: their providers may process data outside the EEA, including in the USA, with appropriate safeguards described in the Cookies Policy. As Time2Show, Inc. is a US company, should any access from outside the EEA occur or a provider change involve a transfer, we will apply a valid transfer mechanism (the EU-US Data Privacy Framework for certified recipients, or Standard Contractual Clauses together with a transfer impact assessment) and update this Policy. You can obtain a copy of the safeguards by writing to the address in section 1. The advertising platforms listed in the Cookies Policy may transfer data under their own mechanisms as independent controllers.
+As a rule, Vesteri service data is stored and processed in the **European Economic Area (EEA)**. Optional Google Analytics and HubSpot tools, loaded with your consent, may be an exception: their providers may process data outside the EEA, including in the USA, with appropriate safeguards described in the Cookies Policy. Should any access from outside the EEA occur or a provider change involve a transfer, we will apply a valid transfer mechanism (the EU-US Data Privacy Framework for certified recipients, or Standard Contractual Clauses together with a transfer impact assessment) and update this Policy. You can obtain a copy of the safeguards by writing to the address in section 1. The advertising platforms listed in the Cookies Policy may transfer data under their own mechanisms as independent controllers.
 
 ## 9. How long we keep data
 

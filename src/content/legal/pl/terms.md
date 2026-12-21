@@ -5,7 +5,7 @@
 
 ## 1. Usługodawca
 
-Usługodawcą jest **Time2Show, Inc.** (Delaware, USA), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, świadcząca usługi pod marką **Vesteri**. Kontakt: contact@vesteri.com, tel. +48 667 953 016.
+Usługodawcą jest **Vesteri P.S.A.**, świadcząca usługi pod marką **Vesteri**. Kontakt: contact@vesteri.com, tel. +48 667 953 016.
 
 ## 2. Rodzaje i zakres usług
 
@@ -49,7 +49,7 @@ Dokładamy należytej staranności, ale nie gwarantujemy nieprzerwanej dostępno
 
 ## 9. Reklamacje
 
-Reklamacje: contact@vesteri.com lub pisemnie na adres z pkt 1. Wskaż: opis problemu, datę, dane kontaktowe. Odpowiadamy w terminie **14 dni**. Konsument może skorzystać z pozasądowych sposobów rozpatrywania sporów, m.in. z pomocy miejskiego/powiatowego rzecznika konsumentów i Inspekcji Handlowej.
+Reklamacje: contact@vesteri.com. Wskaż: opis problemu, datę, dane kontaktowe. Odpowiadamy w terminie **14 dni**. Konsument może skorzystać z pozasądowych sposobów rozpatrywania sporów, m.in. z pomocy miejskiego/powiatowego rzecznika konsumentów i Inspekcji Handlowej.
 
 ## 10. Dane osobowe i cookies
 

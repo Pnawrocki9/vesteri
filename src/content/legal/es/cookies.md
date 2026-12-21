@@ -4,7 +4,7 @@
 
 ## 1. Qué son las cookies y quién las utiliza
 
-Las cookies y tecnologías similares (localStorage, píxeles, etiquetas) las utiliza Time2Show, Inc. (marca Vesteri) y, con tu consentimiento, nuestros socios. Base jurídica: las disposiciones polacas de telecomunicaciones y comunicaciones electrónicas que transponen la Directiva ePrivacy, y el RGPD.
+Las cookies y tecnologías similares (localStorage, píxeles, etiquetas) las utiliza Vesteri P.S.A. (marca Vesteri) y, con tu consentimiento, nuestros socios. Base jurídica: las disposiciones polacas de telecomunicaciones y comunicaciones electrónicas que transponen la Directiva ePrivacy, y el RGPD.
 
 ## 2. El sitio web vesteri.com
 

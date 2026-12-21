@@ -5,7 +5,7 @@
 
 ## 1. Service provider
 
-The service provider is **Time2Show, Inc.** (Delaware, USA), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, providing services under the **Vesteri** brand. Contact: contact@vesteri.com, tel. +48 667 953 016.
+The service provider is **Vesteri P.S.A.**, providing services under the **Vesteri** brand. Contact: contact@vesteri.com, tel. +48 667 953 016.
 
 ## 2. Types and scope of services
 
@@ -49,7 +49,7 @@ We exercise due care but do not guarantee uninterrupted availability of the serv
 
 ## 9. Complaints
 
-Complaints: contact@vesteri.com or in writing to the address in section 1. Please include: a description of the issue, the date, and your contact details. We respond within **14 days**. Consumers may use out-of-court dispute resolution, including consumer ombudsmen and the Trade Inspection.
+Complaints: contact@vesteri.com. Please include: a description of the issue, the date, and your contact details. We respond within **14 days**. Consumers may use out-of-court dispute resolution, including consumer ombudsmen and the Trade Inspection.
 
 ## 10. Personal data and cookies
 

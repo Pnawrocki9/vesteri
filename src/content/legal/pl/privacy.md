@@ -4,9 +4,9 @@
 
 ## 1. Kto jest administratorem Twoich danych
 
-Administratorem Twoich danych osobowych jest **Time2Show, Inc.**, spółka zarejestrowana w stanie Delaware (USA), adres: 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, prowadząca usługę pod marką **Vesteri** („Vesteri", „my"). Prowadzimy działalność operacyjną w Polsce; naszym wiodącym organem nadzorczym w UE jest **Prezes Urzędu Ochrony Danych Osobowych (UODO)**.
+Administratorem Twoich danych osobowych jest **Vesteri P.S.A.**, prowadząca usługę pod marką **Vesteri** („Vesteri", „my"). Prowadzimy działalność operacyjną w Polsce; naszym wiodącym organem nadzorczym w UE jest **Prezes Urzędu Ochrony Danych Osobowych (UODO)**.
 
-Kontakt w sprawach danych osobowych: **privacy@vesteri.com** lub listownie na adres powyżej z dopiskiem „Dane osobowe / Vesteri".
+Kontakt w sprawach danych osobowych: **privacy@vesteri.com**.
 
 Osoba kontaktowa w sprawach ochrony danych: Piotr Nawrocki, privacy@vesteri.com.
 
@@ -90,7 +90,7 @@ Opcjonalne narzędzia serwisu Vesteri.com obejmują Google Analytics (Google Ire
 
 ## 8. Przekazywanie danych poza EOG
 
-Co do zasady dane usług Vesteri są przechowywane i przetwarzane w **Europejskim Obszarze Gospodarczym (EOG)**. Wyjątkiem mogą być opcjonalne narzędzia Google Analytics i HubSpot, uruchamiane po Twojej zgodzie: ich dostawcy mogą przetwarzać dane również poza EOG, w tym w USA, z zastosowaniem odpowiednich zabezpieczeń opisanych w Polityce cookies. Ponieważ Time2Show, Inc. jest spółką amerykańską, gdyby doszło do dostępu do danych spoza EOG lub do zmiany dostawcy wiążącej się z transferem, zastosujemy ważny mechanizm transferowy (EU-US Data Privacy Framework dla certyfikowanych odbiorców albo standardowe klauzule umowne wraz z oceną skutków transferu) i zaktualizujemy tę Politykę. Kopię zabezpieczeń otrzymasz, pisząc na adres z pkt 1. Platformy reklamowe wymienione w Polityce cookies mogą przekazywać dane w ramach własnych mechanizmów jako niezależni administratorzy.
+Co do zasady dane usług Vesteri są przechowywane i przetwarzane w **Europejskim Obszarze Gospodarczym (EOG)**. Wyjątkiem mogą być opcjonalne narzędzia Google Analytics i HubSpot, uruchamiane po Twojej zgodzie: ich dostawcy mogą przetwarzać dane również poza EOG, w tym w USA, z zastosowaniem odpowiednich zabezpieczeń opisanych w Polityce cookies. Gdyby doszło do dostępu do danych spoza EOG lub do zmiany dostawcy wiążącej się z transferem, zastosujemy ważny mechanizm transferowy (EU-US Data Privacy Framework dla certyfikowanych odbiorców albo standardowe klauzule umowne wraz z oceną skutków transferu) i zaktualizujemy tę Politykę. Kopię zabezpieczeń otrzymasz, pisząc na adres z pkt 1. Platformy reklamowe wymienione w Polityce cookies mogą przekazywać dane w ramach własnych mechanizmów jako niezależni administratorzy.
 
 ## 9. Jak długo przechowujemy dane
 

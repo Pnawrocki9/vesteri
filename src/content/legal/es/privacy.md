@@ -4,9 +4,9 @@
 
 ## 1. Quién es el responsable del tratamiento de tus datos
 
-El responsable del tratamiento de tus datos personales es **Time2Show, Inc.**, sociedad registrada en el Estado de Delaware (EE. UU.), con domicilio en 1111B S Governors Ave STE 20579, Dover, DE 19904, EE. UU., que presta servicios bajo la marca **Vesteri** ("Vesteri", "nosotros"). Desarrollamos nuestra actividad operativa en Polonia; nuestra autoridad de control principal en la UE es el **Presidente de la Oficina de Protección de Datos Personales (UODO), Polonia**.
+El responsable del tratamiento de tus datos personales es **Vesteri P.S.A.**, que presta servicios bajo la marca **Vesteri** ("Vesteri", "nosotros"). Desarrollamos nuestra actividad operativa en Polonia; nuestra autoridad de control principal en la UE es el **Presidente de la Oficina de Protección de Datos Personales (UODO), Polonia**.
 
-Contacto para asuntos de datos personales: **privacy@vesteri.com** o por correo postal a la dirección indicada arriba, con la mención "Datos personales / Vesteri".
+Contacto para asuntos de datos personales: **privacy@vesteri.com**.
 
 
 ## 2. Cómo funciona Vesteri: una descripción transparente del tratamiento
@@ -76,7 +76,7 @@ No vendemos tus datos.
 
 ## 8. Transferencias fuera del EEE
 
-Tus datos se almacenan y tratan en servidores situados en el **Espacio Económico Europeo (EEE)**. Por regla general, no transferimos datos fuera del EEE. Dado que Time2Show, Inc. es una sociedad estadounidense, si se produjera algún acceso desde fuera del EEE o un cambio de proveedor implicara una transferencia, aplicaremos un mecanismo de transferencia válido (el Marco de Privacidad de Datos UE-EE. UU. para destinatarios certificados, o cláusulas contractuales tipo junto con una evaluación de impacto de la transferencia) y actualizaremos esta Política. Puedes obtener una copia de las garantías escribiendo a la dirección de la sección 1. Las plataformas publicitarias enumeradas en la Política de cookies pueden transferir datos con arreglo a sus propios mecanismos como responsables independientes.
+Tus datos se almacenan y tratan en servidores situados en el **Espacio Económico Europeo (EEE)**. Por regla general, no transferimos datos fuera del EEE. Si se produjera algún acceso desde fuera del EEE o un cambio de proveedor implicara una transferencia, aplicaremos un mecanismo de transferencia válido (el Marco de Privacidad de Datos UE-EE. UU. para destinatarios certificados, o cláusulas contractuales tipo junto con una evaluación de impacto de la transferencia) y actualizaremos esta Política. Puedes obtener una copia de las garantías escribiendo a la dirección de la sección 1. Las plataformas publicitarias enumeradas en la Política de cookies pueden transferir datos con arreglo a sus propios mecanismos como responsables independientes.
 
 ## 9. Cuánto tiempo conservamos los datos
 

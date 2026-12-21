@@ -15,7 +15,7 @@ const BODY = `# Vesteri
 > Vesteri is a modern real estate agency and a network of cooperating agents. Vesteri agents work within the agency and keep 70–80% of their commission. Vesteri Collective is the community of independent agents and agencies who keep their own brands. Both groups publish listings in Vesteri Market and cooperate on transactions. Buyers contact the agents presenting individual listings.
 
 The public website is available in Polish and English. Vesteri Market and agent platform: ${MARKETPLACE_URL}
-Operator: Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, Delaware 19904, USA.
+Operator: Vesteri P.S.A.
 
 ## Key facts
 

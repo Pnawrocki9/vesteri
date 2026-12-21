@@ -4,7 +4,7 @@
 
 ## 1. Charakter usług
 
-Vesteri (Time2Show, Inc.) świadczy usługi **informacyjne, marketingowe i technologiczne** wspierające samodzielne decyzje inwestycyjne. Nie świadczymy doradztwa inwestycyjnego, prawnego, podatkowego ani wyceny; nie jesteśmy stroną transakcji nabycia nieruchomości i nie składamy oświadczeń w imieniu deweloperów.
+Vesteri P.S.A. świadczy usługi **informacyjne, marketingowe i technologiczne** wspierające samodzielne decyzje inwestycyjne. Nie świadczymy doradztwa inwestycyjnego, prawnego, podatkowego ani wyceny; nie jesteśmy stroną transakcji nabycia nieruchomości i nie składamy oświadczeń w imieniu deweloperów.
 
 W odniesieniu do wybranych inwestycji zagranicznych z portfolio Vesteri działamy na zlecenie dewelopera (strony sprzedającej) w zakresie wskazanym w karcie oferty; nie świadczymy usługi pośrednictwa na rzecz kupującego.
 

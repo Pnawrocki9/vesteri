@@ -16,7 +16,7 @@
 
 ## Cómo presentar una solicitud
 
-Escribe a **privacy@vesteri.com** (asunto: "RGPD") o por correo postal (dirección en la Política de privacidad). Indica qué derecho ejerces. Podemos pedirte una verificación adicional de identidad, proporcionada y solo cuando sea necesaria.
+Escribe a **privacy@vesteri.com** (asunto: "RGPD"). Indica qué derecho ejerces. Podemos pedirte una verificación adicional de identidad, proporcionada y solo cuando sea necesaria.
 
 **Plazos:** respondemos sin dilación indebida y, a más tardar, en el plazo de **un mes**; para solicitudes complejas podemos ampliarlo otros 2 meses, informándote de la ampliación. El ejercicio de tus derechos es gratuito (ante solicitudes manifiestamente excesivas podemos cobrar una tasa razonable o negarnos, con justificación).
 

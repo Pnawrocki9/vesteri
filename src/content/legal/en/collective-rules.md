@@ -2,11 +2,11 @@
 
 Membership, listing publication and Vesteri Channels rules
 
-Version 2.2 · Effective from: 28 October 2026 · Operator: Time2Show, Inc.
+Version 2.2 · Effective from: 28 October 2026 · Operator: Vesteri P.S.A.
 
 ## **§ 1. General provisions**
 
-1\. Vesteri Collective (the “Collective”) is a community of independent real estate agents and agencies operated by Time2Show, Inc. (Delaware, USA), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, under the Vesteri brand (“Vesteri”). Contact for Collective matters: collective@vesteri.com.
+1\. Vesteri Collective (the “Collective”) is a community of independent real estate agents and agencies operated by Vesteri P.S.A., under the Vesteri brand (“Vesteri”). Contact for Collective matters: collective@vesteri.com.
 
 2\. These Rules govern membership, listing standards and use of Vesteri Channels. The Vesteri system at vesteri.estalara.com (the “System”), including Vesteri Market, is also subject to separate Platform Terms. These Rules apply to membership and Vesteri Channels.
 
@@ -90,7 +90,7 @@ Version 2.2 · Effective from: 28 October 2026 · Operator: Time2Show, Inc.
 
 5\. Where a Member’s continued activity threatens harm to buyers or the network, Vesteri may suspend the Member with immediate effect for the duration of the proceedings.
 
-6\. A decision may be appealed within 14 days and is decided within 30 days. While the Collective has no more than 100 Members, appeals are decided by the Board of Directors of Time2Show, Inc. Once the Collective exceeds 100 Members, a Collective Committee is appointed and takes over deciding appeals. The appeal decision is final within the Collective and does not exclude recourse to the courts.
+6\. A decision may be appealed within 14 days and is decided within 30 days. While the Collective has no more than 100 Members, appeals are decided by the Board of Directors of Vesteri P.S.A. Once the Collective exceeds 100 Members, a Collective Committee is appointed and takes over deciding appeals. The appeal decision is final within the Collective and does not exclude recourse to the courts.
 
 ## **§ 9. Term and termination of membership**
 

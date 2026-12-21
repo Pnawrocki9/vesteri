@@ -4,7 +4,7 @@
 
 ## 1. Art der Dienste
 
-Vesteri (Time2Show, Inc.) erbringt **Informations-, Marketing- und Technologiedienste**, die eigenständige Anlageentscheidungen unterstützen. Wir erbringen keine Anlage-, Rechts-, Steuer- oder Bewertungsberatung; wir sind nicht Partei irgendeiner Immobilientransaktion und geben keine Erklärungen im Namen der Bauträger ab.
+Vesteri P.S.A. erbringt **Informations-, Marketing- und Technologiedienste**, die eigenständige Anlageentscheidungen unterstützen. Wir erbringen keine Anlage-, Rechts-, Steuer- oder Bewertungsberatung; wir sind nicht Partei irgendeiner Immobilientransaktion und geben keine Erklärungen im Namen der Bauträger ab.
 
 ## 2. Prüfung der Bauträger
 

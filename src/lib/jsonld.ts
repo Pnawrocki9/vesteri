@@ -10,7 +10,7 @@ import {
 
 // Structured data for the site.
 //
-// Every value below traces to something already in the repo — the address in
+// Every value below traces to something already in the repo — the company name in
 // the footer copy, the contact details in lib/site, the routing table — and to
 // something a visitor can see on the page. Nothing is authored to fill a
 // schema field, because structured data that does not match visible content is
@@ -28,19 +28,9 @@ type Locale = (typeof routing.locales)[number];
 const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
-// Head office as printed in the site footer (developers.footer.addr).
 // Same positioning as the summary in llms.txt and the meta copy.
 const ORGANIZATION_DESCRIPTION =
   'Vesteri is a modern real estate agency and a network of cooperating agents. Vesteri agents and the independent agents of Vesteri Collective publish local and international listings in Vesteri Market, follow shared professional standards and exchange experience in Vesteri Channels.';
-
-const ADDRESS = {
-  '@type': 'PostalAddress',
-  streetAddress: '1111B S Governors Ave STE 20579',
-  addressLocality: 'Dover',
-  addressRegion: 'DE',
-  postalCode: '19904',
-  addressCountry: 'US',
-} as const;
 
 export function organizationJsonLd() {
   return {
@@ -49,15 +39,12 @@ export function organizationJsonLd() {
     name: 'Vesteri Collective',
     alternateName: ['Vesteri', 'Vesteri Market'],
     description: ORGANIZATION_DESCRIPTION,
-    // Vesteri is a brand of Time2Show, Inc. — stated on the About page and in
-    // the footer of every page that has one.
-    legalName: 'Time2Show, Inc.',
+    legalName: 'Vesteri P.S.A.',
     url: SITE_URL,
     logo: `${SITE_URL}/logo/vesteri-mark-teal-gradient.svg`,
     image: `${SITE_URL}/og/vesteri-og.png`,
     email: CONTACT_EMAIL,
     telephone: CONTACT_PHONE_TEL,
-    address: ADDRESS,
     contactPoint: [
       {
         '@type': 'ContactPoint',

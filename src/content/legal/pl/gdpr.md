@@ -2,7 +2,7 @@
 
 **Jak zrealizować prawa dotyczące danych osobowych w Vesteri**
 
-Administrator: Time2Show, Inc. (marka Vesteri), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA · Wersja 1.2 · Obowiązuje od: 28 października 2026 r.
+Administrator: Vesteri P.S.A. · Wersja 1.2 · Obowiązuje od: 28 października 2026 r.
 
 ## Przysługują Ci prawa:
 
@@ -18,7 +18,7 @@ Administrator: Time2Show, Inc. (marka Vesteri), 1111B S Governors Ave STE 20579,
 
 ## Jak złożyć wniosek
 
-Napisz: **privacy@vesteri.com** (temat: „RODO") lub listownie (adres w Polityce prywatności). Opisz, z którego prawa korzystasz. Możemy poprosić o dodatkową weryfikację tożsamości — proporcjonalną, tylko gdy to konieczne.
+Napisz: **privacy@vesteri.com** (temat: „RODO"). Opisz, z którego prawa korzystasz. Możemy poprosić o dodatkową weryfikację tożsamości — proporcjonalną, tylko gdy to konieczne.
 
 Osoba kontaktowa w sprawach ochrony danych: Piotr Nawrocki, privacy@vesteri.com.
 

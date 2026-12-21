@@ -10,7 +10,7 @@ export const AFFILIATE_TERMS_MD = `# Vesteri Affiliate Program Terms
 
 Version 2026-08-v1. Effective from [EFFECTIVE DATE].
 
-These Terms govern participation in the Vesteri Affiliate Program (the "Program") operated by Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, [COMPANY REGISTRATION NUMBER] ("Vesteri", "we", "us"). By registering, you ("Affiliate", "you") accept these Terms.
+These Terms govern participation in the Vesteri Affiliate Program (the "Program") operated by Vesteri P.S.A. ("Vesteri", "we", "us"). By registering, you ("Affiliate", "you") accept these Terms.
 
 ## 1. What the Program is
 
@@ -103,11 +103,11 @@ These Terms govern participation in the Vesteri Affiliate Program (the "Program"
 
 export const AFFILIATE_PRIVACY_MD = `# Affiliate Program Privacy Notice
 
-Version 2026-08-v1. This notice explains how Time2Show, Inc. ("we") processes personal data of participants in the Vesteri Affiliate Program. It supplements our general Privacy Policy at [www.vesteri.com/en/privacy-policy](https://www.vesteri.com/en/privacy-policy).
+Version 2026-08-v1. This notice explains how Vesteri P.S.A. ("we") processes personal data of participants in the Vesteri Affiliate Program. It supplements our general Privacy Policy at [www.vesteri.com/en/privacy-policy](https://www.vesteri.com/en/privacy-policy).
 
 ## Controller
 
-Time2Show, Inc., 1111B S Governors Ave STE 20579, Dover, DE 19904, USA. Contact for privacy matters: privacy@vesteri.com.
+Vesteri P.S.A. Contact for privacy matters: privacy@vesteri.com.
 
 ## What we collect
 

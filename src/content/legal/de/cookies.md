@@ -4,7 +4,7 @@
 
 ## 1. Was Cookies sind und wer sie einsetzt
 
-Cookies und ähnliche Technologien (localStorage, Pixel, Tags) setzen Time2Show, Inc. (Marke Vesteri) und, mit Ihrer Einwilligung, unsere Partner ein. Rechtsgrundlage: die polnischen Telekommunikations- bzw. E-Kommunikations-Vorschriften zur Umsetzung der ePrivacy-Richtlinie sowie die DSGVO.
+Cookies und ähnliche Technologien (localStorage, Pixel, Tags) setzen Vesteri P.S.A. (Marke Vesteri) und, mit Ihrer Einwilligung, unsere Partner ein. Rechtsgrundlage: die polnischen Telekommunikations- bzw. E-Kommunikations-Vorschriften zur Umsetzung der ePrivacy-Richtlinie sowie die DSGVO.
 
 ## 2. Die Website vesteri.com
 

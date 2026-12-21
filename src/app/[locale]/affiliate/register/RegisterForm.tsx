@@ -96,7 +96,7 @@ export default function RegisterForm() {
           </span>
         </label>
         <p className="text-[12px] leading-[1.6] text-muted">
-          Data controller: Time2Show, Inc. We process your data to run the Affiliate Program and pay
+          Data controller: Vesteri P.S.A. We process your data to run the Affiliate Program and pay
           commission. Details and your rights:{' '}
           <Link href="/affiliate/privacy" target="_blank" className="text-accent-deep underline">
             Privacy Notice

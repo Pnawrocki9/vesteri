@@ -4,7 +4,7 @@
 
 ## 1. What cookies are and who uses them
 
-Cookies and similar technologies, including localStorage and analytics tags, are used by **Time2Show, Inc.** (Vesteri brand), 1111B S Governors Ave STE 20579, Dover, Delaware 19904, USA. Privacy enquiries: **privacy@vesteri.com**. Our [Privacy Policy](https://www.vesteri.com/en/privacy-policy) explains personal data processing.
+Cookies and similar technologies, including localStorage and analytics tags, are used by **Vesteri P.S.A.** Privacy enquiries: **privacy@vesteri.com**. Our [Privacy Policy](https://www.vesteri.com/en/privacy-policy) explains personal data processing.
 
 Necessary cookies deliver the service you request. Optional Google Analytics and HubSpot tools are loaded only with your consent, under Article 399 of the Polish Electronic Communications Law of 12 July 2024. The legal basis for processing the associated personal data is Article 6(1)(a) GDPR.
 

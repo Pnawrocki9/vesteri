@@ -4,7 +4,7 @@
 
 ## 1. Naturaleza de los servicios
 
-Vesteri (Time2Show, Inc.) presta **servicios de información, marketing y tecnología** que apoyan decisiones de inversión independientes. No prestamos asesoramiento de inversión, jurídico, fiscal ni de valoración; no somos parte de ninguna transacción de compraventa de inmuebles y no hacemos declaraciones en nombre de los promotores.
+Vesteri P.S.A. presta **servicios de información, marketing y tecnología** que apoyan decisiones de inversión independientes. No prestamos asesoramiento de inversión, jurídico, fiscal ni de valoración; no somos parte de ninguna transacción de compraventa de inmuebles y no hacemos declaraciones en nombre de los promotores.
 
 ## 2. Verificación de los promotores
 

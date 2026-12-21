@@ -4,7 +4,7 @@
 
 ## 1. Czym są cookies i kto je stosuje
 
-Cookies i podobne technologie, w tym localStorage i tagi analityczne, stosuje **Time2Show, Inc.** (marka Vesteri), 1111B S Governors Ave STE 20579, Dover, Delaware 19904, USA. Kontakt w sprawach prywatności: **privacy@vesteri.com**. Zasady przetwarzania danych osobowych opisuje [Polityka prywatności](https://www.vesteri.com/pl/polityka-prywatnosci).
+Cookies i podobne technologie, w tym localStorage i tagi analityczne, stosuje **Vesteri P.S.A.** Kontakt w sprawach prywatności: **privacy@vesteri.com**. Zasady przetwarzania danych osobowych opisuje [Polityka prywatności](https://www.vesteri.com/pl/polityka-prywatnosci).
 
 Cookies niezbędne służą świadczeniu usługi, o którą prosisz. Opcjonalne narzędzia Google Analytics i HubSpot uruchamiamy wyłącznie po Twojej zgodzie, zgodnie z art. 399 ustawy z 12 lipca 2024 r. — Prawo komunikacji elektronicznej. Podstawą przetwarzania związanych z nimi danych osobowych jest art. 6 ust. 1 lit. a RODO.
 

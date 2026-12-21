@@ -4,7 +4,7 @@
 
 ## 1. Nature of the services
 
-Vesteri (Time2Show, Inc.) provides **information, marketing, and technology services** supporting independent investment decisions. We do not provide investment, legal, tax, or valuation advice; we are not a party to any property purchase transaction and make no representations on behalf of developers.
+Vesteri P.S.A. provides **information, marketing, and technology services** supporting independent investment decisions. We do not provide investment, legal, tax, or valuation advice; we are not a party to any property purchase transaction and make no representations on behalf of developers.
 
 For selected international developments in the Vesteri portfolio we act on behalf of the developer (the selling side) to the extent stated in the listing card; we do not provide brokerage services to the buyer.
 

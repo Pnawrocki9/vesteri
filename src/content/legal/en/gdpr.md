@@ -2,7 +2,7 @@
 
 **How to exercise your personal data rights at Vesteri**
 
-Controller: Time2Show, Inc. (Vesteri brand), 1111B S Governors Ave STE 20579, Dover, DE 19904, USA · Version 1.2 · Effective from: 28 October 2026
+Controller: Vesteri P.S.A. · Version 1.2 · Effective from: 28 October 2026
 
 ## You have the following rights:
 
@@ -18,7 +18,7 @@ Controller: Time2Show, Inc. (Vesteri brand), 1111B S Governors Ave STE 20579, Do
 
 ## How to submit a request
 
-Write to: **privacy@vesteri.com** (subject: "GDPR") or by post (address in the Privacy Policy). Describe which right you are exercising. We may ask for additional identity verification — proportionate, and only where necessary.
+Write to: **privacy@vesteri.com** (subject: "GDPR"). Describe which right you are exercising. We may ask for additional identity verification — proportionate, and only where necessary.
 
 Contact person for data protection matters: Piotr Nawrocki, privacy@vesteri.com.
 

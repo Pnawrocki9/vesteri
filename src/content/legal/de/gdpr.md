@@ -16,7 +16,7 @@
 
 ## Wie Sie einen Antrag stellen
 
-Schreiben Sie an **privacy@vesteri.com** (Betreff: „DSGVO") oder per Post (Anschrift in der Datenschutzerklärung). Beschreiben Sie, welches Recht Sie ausüben. Wir können um eine zusätzliche Identitätsprüfung bitten — verhältnismäßig und nur, soweit erforderlich.
+Schreiben Sie an **privacy@vesteri.com** (Betreff: „DSGVO"). Beschreiben Sie, welches Recht Sie ausüben. Wir können um eine zusätzliche Identitätsprüfung bitten — verhältnismäßig und nur, soweit erforderlich.
 
 **Fristen:** Wir antworten ohne unangemessene Verzögerung, spätestens innerhalb **eines Monats**; bei komplexen Anträgen können wir um weitere 2 Monate verlängern und informieren Sie über die Verlängerung. Die Ausübung Ihrer Rechte ist unentgeltlich (bei offenkundig exzessiven Anträgen können wir ein angemessenes Entgelt verlangen oder den Antrag mit Begründung ablehnen).
 

@@ -4,9 +4,9 @@
 
 ## 1. Wer für Ihre Daten verantwortlich ist
 
-Verantwortlicher für Ihre personenbezogenen Daten ist **Time2Show, Inc.**, eine im Bundesstaat Delaware (USA) eingetragene Gesellschaft, Anschrift: 1111B S Governors Ave STE 20579, Dover, DE 19904, USA, die ihre Dienste unter der Marke **Vesteri** erbringt („Vesteri", „wir"). Unsere operative Tätigkeit üben wir in Polen aus; unsere federführende Aufsichtsbehörde in der EU ist der **Präsident des polnischen Amts für den Schutz personenbezogener Daten (UODO)**.
+Verantwortlicher für Ihre personenbezogenen Daten ist **Vesteri P.S.A.**, die ihre Dienste unter der Marke **Vesteri** erbringt („Vesteri", „wir"). Unsere operative Tätigkeit üben wir in Polen aus; unsere federführende Aufsichtsbehörde in der EU ist der **Präsident des polnischen Amts für den Schutz personenbezogener Daten (UODO)**.
 
-Kontakt in Datenschutzangelegenheiten: **privacy@vesteri.com** oder per Post an die obige Anschrift mit dem Vermerk „Personenbezogene Daten / Vesteri".
+Kontakt in Datenschutzangelegenheiten: **privacy@vesteri.com**.
 
 
 ## 2. Wie Vesteri funktioniert: eine transparente Beschreibung der Verarbeitung
@@ -76,7 +76,7 @@ Wir verkaufen Ihre Daten nicht.
 
 ## 8. Übermittlungen außerhalb des EWR
 
-Ihre Daten werden auf Servern im **Europäischen Wirtschaftsraum (EWR)** gespeichert und verarbeitet. In der Regel übermitteln wir keine Daten außerhalb des EWR. Da Time2Show, Inc. eine US-Gesellschaft ist, werden wir, sollte es zu einem Zugriff von außerhalb des EWR kommen oder ein Anbieterwechsel eine Übermittlung mit sich bringen, einen gültigen Übermittlungsmechanismus anwenden (das EU-US Data Privacy Framework für zertifizierte Empfänger oder Standardvertragsklauseln zusammen mit einer Übermittlungs-Folgenabschätzung) und diese Erklärung aktualisieren. Eine Kopie der Garantien erhalten Sie auf Anfrage an die Anschrift in Abschnitt 1. Die in der Cookie-Richtlinie genannten Werbeplattformen können Daten nach ihren eigenen Mechanismen als eigenständige Verantwortliche übermitteln.
+Ihre Daten werden auf Servern im **Europäischen Wirtschaftsraum (EWR)** gespeichert und verarbeitet. In der Regel übermitteln wir keine Daten außerhalb des EWR. Sollte es zu einem Zugriff von außerhalb des EWR kommen oder ein Anbieterwechsel eine Übermittlung mit sich bringen, werden wir einen gültigen Übermittlungsmechanismus anwenden (das EU-US Data Privacy Framework für zertifizierte Empfänger oder Standardvertragsklauseln zusammen mit einer Übermittlungs-Folgenabschätzung) und diese Erklärung aktualisieren. Eine Kopie der Garantien erhalten Sie auf Anfrage an die E-Mail-Adresse in Abschnitt 1. Die in der Cookie-Richtlinie genannten Werbeplattformen können Daten nach ihren eigenen Mechanismen als eigenständige Verantwortliche übermitteln.
 
 ## 9. Wie lange wir Daten aufbewahren
 
